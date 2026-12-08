@@ -1,1 +1,0 @@
-# -CNTT5-_IT301_Session05_Ex06-
